@@ -1,0 +1,18 @@
+certification,question,optionA,optionB,optionC,optionD,correctAnswer
+downloads,What is full form of CPA,Customer Provider Accountnumber,Customer Procurer Account Holder,Client Provider Account,Customer Provider Access number,Customer Provider Access number
+downloads,What is the primary purpose of CPA?,User authentication,Data storage,Account access management,Email delivery,Account access management
+downloads,Which of the following is required for CPA access?,Email verification,Social Security number,Government issued ID,Phone number,Email verification
+downloads,How long is a CPA valid for?,6 months,1 year,2 years,3 years,1 year
+downloads,What information should you never share related to CPA?,Access credentials,Account number,Personal ID number,All of the above,All of the above
+uds_plg,KW/KWH Energy unit will be used for what service type?,Water,Sewer,Natural Gas,Electricity,Electricity
+uds_plg,What does UDS stand for?,Utility Data System,User Data Service,Unified Delivery System,Universal Data Source,Utility Data System
+uds_plg,What does PLG stand for?,Process Linking Gateway,Primary Load Gateway,Performance Level Gateway,Production Logistics Gateway,Process Linking Gateway
+uds_plg,Which service type uses CCF as its measurement unit?,Water,Natural Gas,Electricity,Sewer,Water
+uds_plg,What is the main purpose of the UDS/PLG system?,User authentication,Utility data collection and tracking,Customer billing,Service scheduling,Utility data collection and tracking
+uds_plg,How often should UDS data be updated?,Daily,Weekly,Monthly,Quarterly,Daily
+uds_plg,What format should be used when submitting UDS readings?,Decimal format,Whole numbers only,Percentage format,Scientific notation,Decimal format
+plug,What is PLUG primarily used for?,User access,Service provisioning,Payment processing,Complaint management,Service provisioning
+plug,Which departments typically use PLUG?,Billing only,Operations only,Both Billing and Operations,Finance only,Both Billing and Operations
+plug,How long does a typical PLUG process take?,1-2 hours,4-8 hours,1-2 days,1 week,1-2 days
+plug,What is the success rate threshold for PLUG implementation?,75%,80%,85%,90%,85%
+plug,Which of the following is NOT a component of PLUG?,Data validation,Service verification,Customer notification,Hardware installation,Hardware installation
